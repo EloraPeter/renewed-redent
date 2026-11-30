@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MochiDo
 
-## Getting Started
+MochiDo is a student productivity app focused on assignments, routines, reminders, and academic progress. This repository is the Next.js application variant named `renewed-redent`; it is separate from the `redent` marketing/dashboard prototype and the `mochido-timeapp` repository.
 
-First, run the development server:
+## Requirements
 
-```bash
+- Node.js and npm
+- PostgreSQL and the configured authentication/notification services for server-backed features
+
+## Local development
+
+```sh
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The development script starts Next.js with Webpack. Use `npm run build` to build for production, `npm start` to serve a production build, and `npm run lint` to run ESLint.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/` — Next.js routes for marketing, login, signup, and dashboard
+- `src/components/` — shared UI components
+- `src/actions/` — server actions
+- `src/lib/` — application integrations and helpers
+- `src/types/` — shared TypeScript types
+- `public/` — static assets
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Configure database and provider secrets through local environment variables. Do not commit real credentials. Confirm the required variable names from the integration code and example environment files before deploying.
